@@ -22,6 +22,12 @@ services:
         command: daemon
 ```
 
+## Configuration
+
+The first time you run `cross-seed` in a Docker container, it will automatically
+create a configuration file at `/config/config.js`. To modify it, map the
+`/config` directory and open the file in the editor of your choice.
+
 ## Running periodically
 
 I don't really recommend running `cross-seed search` on a schedule as it makes
