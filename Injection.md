@@ -1,14 +1,16 @@
-If you use rTorrent, `cross-seed` can inject the torrents it finds directly into
+If you use rTorrent or qBittorrent, `cross-seed` can inject the torrents it finds directly into
 your torrent client. All you have to do is pass two command line flags:
 
 ```shell script
 cross-seed search -A inject --rtorrent-rpc-url http://user:pass@localhost/RPC2
+# or 
+cross-seed search -A inject --qbittorrent-url http://user:pass@localhost:8080
 ```
 
-It will load the torrent into rTorrent with the label set to `cross-seed` and
+It will load the torrent into your client with the label set to `cross-seed` and
 start it, fully automatically.
 
-> If you use Docker, you'll need to make sure that your `cross-seed` container
+> If you use rTorrent and Docker, you'll need to make sure that your `cross-seed` container
 > has read access to the data directories of your torrents, mapped to the same
 > path as rTorrent. In order for `cross-seed` to prove to rTorrent that a
 > torrent is completed, it must check the modification timestamps of all the

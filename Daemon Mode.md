@@ -1,5 +1,4 @@
-`cross-seed` has a beta feature called daemon mode. As of right now it only
-works with rTorrent, and I recommend using [[Docker]].
+`cross-seed` has a beta feature called daemon mode. I recommend using [[Docker]].
 
 It starts an HTTP server, listening on port 2468. **_Don't expose this port to
 the internet._** It will respond to a POST request with an
@@ -8,7 +7,9 @@ following parameters:
 
 ```json5
 {
+    // one of { name, infoHash } is required 
 	name: "<torrent name here>",
+	infoHash: "<infoHash of torrent>",
 	outputDir: "/path/to/output/dir", // optional
 	trackers: ["oink", "tehconnection"], //optional
 }
@@ -36,6 +37,8 @@ curl -XPOST http://localhost:2468/api/webhook \
 If you are using rTorrent, you can adapt
 [these instructions](https://www.filebot.net/forums/viewtopic.php?p=5316#p5316)
 to run the `curl` command on finished download.
+
+If you are using qBittorrent, you can use a similar setup with the "Run script on torrent completion" setting. 
 
 ### How to run the daemon without docker
 
