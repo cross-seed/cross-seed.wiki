@@ -18,10 +18,10 @@ start it, fully automatically.
 
 ## How do I find my rTorrent RPC url?
 
-If you use ruTorrent, you most likely have an rtorrent RPC url at
-`/path/to/rutorrent/RPC2`. If you don't use ruTorrent then it's likely you'll
+If you use ruTorrent, you likely have an rtorrent RPC url at
+`http://host:port/path/to/rutorrent/RPC2`. If you don't use ruTorrent then it's likely you'll
 have to
-[set up the endpoint yourself with a web server](https://github.com/linuxserver/reverse-proxy-confs/blob/77a6dee1318c320900ce3d50390dc8becaf192f7/rutorrent.subfolder.conf.sample#L30-L54).
+[set up the endpoint yourself with a web server](https://github.com/linuxserver/docker-rutorrent/issues/122#issuecomment-769009432).
 
 ## Can `cross-seed` connect to rTorrent over an SCGI port or unix socket?
 
