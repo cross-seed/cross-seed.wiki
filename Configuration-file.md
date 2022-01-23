@@ -6,7 +6,7 @@ would like to use a different directory than the default, you can set the
 `CONFIG_DIR` environment variable.
 
 For details on the individual parameters, please read the
-[configuration template](https://github.com/mmgoodnow/cross-seed/blob/master/src/config.template.js).
+[configuration template](https://github.com/mmgoodnow/cross-seed/blob/master/src/config.template.cjs).
 
 To create a configuration file, run
 
