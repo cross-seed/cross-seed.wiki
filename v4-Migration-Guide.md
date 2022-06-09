@@ -10,8 +10,8 @@
 | `-o`/`--offset` was removed | CLI arguments | `-o 0`/`--offset 0` | [N/A] |
 | `trackers` was removed | Config file | `trackers: ["oink", "tehconnection"],` | `torznab: ["http://localhost/prowlarr/1/api?apikey=APIKEY", "http://localhost/prowlarr/2/api?apikey=APIKEY"],` | You'll have to use Torznab mode, see the README for instructions to find your torznab urls. You can also remove your `jackettApiKey` and `jackettServerUrl` config options.
 | `-t`/`--trackers` was removed | CLI arguments | `-t oink,tehconnection` | `--torznab http://localhost/prowlarr/1/api?apikey=APIKEY http://localhost/prowlarr/2/api?apikey=APIKEY` (separated by spaces) | You'll have to use Torznab mode, see the README for instructions to find your torznab urls. You can also remove your `-k`/`--jackett-api-key` and `-u`/`--jackett-server-url` CLI arguments.
-| `searchAll` | Configuration file | `searchAll: true,` | `includeEpisodes: true, allowNonVideos: true,`
-| `-a`/`--search-all` | CLI arguments | `-a` | `--allow-non-videos --include-episodes` | 
+| `searchAll` | Configuration file | `searchAll: true,` | `includeEpisodes: true, includeNonVideos: true,`
+| `-a`/`--search-all` | CLI arguments | `-a` | `--include-non-videos --include-episodes` | 
 
 # New: support for periodic searches and RSS scans
 - Use the new `rssCadence`/`--rss-cadence` option to do periodic RSS scans
